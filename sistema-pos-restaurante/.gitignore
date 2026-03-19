@@ -1,0 +1,6 @@
+# Archivos ignorados por git
+*.pyc
+__pycache__/
+.env
+*.sqlite3
+media/

@@ -1,0 +1,4 @@
+# Docker ignore
+.env
+__pycache__
+*.pyc
